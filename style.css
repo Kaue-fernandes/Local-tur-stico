@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.root {
+    font-family: "open-sans", serif;
+
+}
+
+
+
+body {
+    background-color: #F5F4F0;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    margin-top: 50px;
+    padding-left: 500px;
+}
+
+#page {
+    margin: center;
+    width: 800px;
+    padding: 24px;
+}
+
+p {
+    padding-right: 50%;
+    font-size: 14px;
+    align-items: center;
+    display: flex;
+    color: #333333;
+}
+
+h1, h3 {
+    font-size: 16px;
+    color: #E1624F;
+    margin-top: 15px;
+}
+
+h2, h4, h5, h6 {
+    margin-top: 5px;
+    font-size: 30px;
+    color: #1B1B1B;
+}
+
+caption {
+    margin-top: 5px;
+    font-size: 30px;
+}
+#Imagem-de-Busan {
+    margin-top: 40px;
+    width: 725px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+#Imagem-de-Busan-2 {
+    margin-top: 20px;
+    width: 725px;
+    height: 200px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+ul {
+    padding-left: 24px;
+}
+
+legend {
+    margin-top: 10px;
+    padding-left: 14px;
+    color: #333333;
+}
+.azul {
+    color:#0C51A7;
+}
+
+span {
+    margin-top: 10px;
+    font-size: 30px;
+    color: #1B1B1B;
+}
+
+.purple {
+    color:#591B98;
+}
+
+.pink {
+    color:#E5245E;
+
+}
+
+.orange{
+    color:#E95E10;
+}
+
+footer{
+
+    margin-top: 30px;
+    color: #333333;
+    padding-left: 750px;
+    padding-bottom: 24px;
+}
+
